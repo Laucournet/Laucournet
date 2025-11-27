@@ -1,13 +1,6 @@
 <!-- HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2EC4B6&height=220&section=header&text=laucournet&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=32"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <b>SI 회사 운영자 · 풀스택 개발자 · 자동화 & 서비스 개발 지향</b><br/>
-  React · Next.js · Flutter · Node.js · Python · DevOps · Automation
+  <img src="./header.svg" width="900" />
 </div>
 
 ---
