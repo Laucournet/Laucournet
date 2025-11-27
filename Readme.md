@@ -5,6 +5,20 @@
 
 ---
 
+# 📊 Development Metrics
+
+## 🔥 GitHub Stats
+<div align="center">
+  <img src="./fake-stats.svg" width="520" />
+</div>
+
+## ⚡ Contribution Graph
+<div align="center">
+  <img src="./fake-contrib.svg" width="900" />
+</div>
+
+---
+
 # 🧭 About Me
 ```yaml
 name: Son Yi Hyeon
@@ -57,20 +71,6 @@ currently_learning:
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white"/>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white"/>
-</div>
-
----
-
-# 📊 Development Metrics
-
-## 🔥 GitHub Stats
-<div align="center">
-  <img src="./fake-stats.svg" width="520" />
-</div>
-
-## ⚡ Contribution Graph
-<div align="center">
-  <img src="./fake-contrib.svg" width="900" />
 </div>
 
 ---
