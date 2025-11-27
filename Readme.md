@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2EC4B6&height=220&section=header&text=laucournet%20(손이현)&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=32"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2EC4B6&height=220&section=header&text=laucournet&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=32"/>
 </div>
 
 <br/>
@@ -72,13 +72,12 @@ currently_learning:
 
 ## 🔥 GitHub Stats
 <div align="center">
-  <img height="165px" src="https://github-readme-stats.vercel.app/api?username=laucournet&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laucournet&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="./fake-stats.svg" width="520" />
 </div>
 
 ## ⚡ Contribution Graph
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=laucournet&area=true&hide_border=true&theme=react-dark" />
+  <img src="./fake-contrib.svg" width="900" />
 </div>
 
 ---

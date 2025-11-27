@@ -1,0 +1,147 @@
+<svg width="980" height="280" viewBox="0 0 980 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .card {
+      fill: #0d1117;
+    }
+    .title {
+      font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      fill: #58d5d9;
+    }
+    .axis-label {
+      font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;
+      font-size: 13px;
+      fill: #58d5d9;
+    }
+    .tick-label {
+      font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;
+      font-size: 11px;
+      fill: #4a5568;
+    }
+  </style>
+
+  <!-- 카드 배경 -->
+  <rect x="0" y="0" width="980" height="280" class="card"/>
+
+  <!-- 제목 -->
+  <text x="490" y="35" text-anchor="middle" class="title">DLNL Son's Contribution Graph</text>
+
+  <!-- Y축 라벨 (세로로 회전) -->
+  <text x="25" y="145" class="axis-label" transform="rotate(-90, 25, 145)">Commits</text>
+
+  <!-- X축 라벨 -->
+  <text x="520" y="268" text-anchor="middle" class="axis-label">Months</text>
+
+  <!-- 그래프 영역 박스 -->
+  <rect x="80" y="55" width="860" height="165" stroke="#21262d" stroke-dasharray="2,4" fill="none" />
+
+  <!-- 가로 그리드 (0, 100, 200, 300, 400 기준) -->
+  <g stroke="#21262d" stroke-width="0.7" stroke-dasharray="2,4">
+    <line x1="80" y1="220" x2="940" y2="220" />
+    <line x1="80" y1="179" x2="940" y2="179" />
+    <line x1="80" y1="138" x2="940" y2="138" />
+    <line x1="80" y1="97" x2="940" y2="97" />
+    <line x1="80" y1="55" x2="940" y2="55" />
+  </g>
+
+  <!-- 세로 그리드 (12개월) -->
+  <g stroke="#21262d" stroke-width="0.7" stroke-dasharray="2,4">
+    <line x1="80" y1="55" x2="80" y2="220" />
+    <line x1="152" y1="55" x2="152" y2="220" />
+    <line x1="224" y1="55" x2="224" y2="220" />
+    <line x1="296" y1="55" x2="296" y2="220" />
+    <line x1="368" y1="55" x2="368" y2="220" />
+    <line x1="440" y1="55" x2="440" y2="220" />
+    <line x1="512" y1="55" x2="512" y2="220" />
+    <line x1="584" y1="55" x2="584" y2="220" />
+    <line x1="656" y1="55" x2="656" y2="220" />
+    <line x1="728" y1="55" x2="728" y2="220" />
+    <line x1="800" y1="55" x2="800" y2="220" />
+    <line x1="872" y1="55" x2="872" y2="220" />
+    <line x1="940" y1="55" x2="940" y2="220" />
+  </g>
+
+  <!-- Y축 tick 라벨 -->
+  <text x="70" y="224" text-anchor="end" class="tick-label">0</text>
+  <text x="70" y="183" text-anchor="end" class="tick-label">100</text>
+  <text x="70" y="142" text-anchor="end" class="tick-label">200</text>
+  <text x="70" y="101" text-anchor="end" class="tick-label">300</text>
+  <text x="70" y="59" text-anchor="end" class="tick-label">400</text>
+
+  <!-- X축 tick 라벨 (월) -->
+  <text x="80" y="240" text-anchor="middle" class="tick-label">Jan</text>
+  <text x="152" y="240" text-anchor="middle" class="tick-label">Feb</text>
+  <text x="224" y="240" text-anchor="middle" class="tick-label">Mar</text>
+  <text x="296" y="240" text-anchor="middle" class="tick-label">Apr</text>
+  <text x="368" y="240" text-anchor="middle" class="tick-label">May</text>
+  <text x="440" y="240" text-anchor="middle" class="tick-label">Jun</text>
+  <text x="512" y="240" text-anchor="middle" class="tick-label">Jul</text>
+  <text x="584" y="240" text-anchor="middle" class="tick-label">Aug</text>
+  <text x="656" y="240" text-anchor="middle" class="tick-label">Sep</text>
+  <text x="728" y="240" text-anchor="middle" class="tick-label">Oct</text>
+  <text x="800" y="240" text-anchor="middle" class="tick-label">Nov</text>
+  <text x="872" y="240" text-anchor="middle" class="tick-label">Dec</text>
+
+  <!-- 기여 영역 (우상향 곡선) -->
+  <polygon
+    fill="#58d5d922"
+    stroke="none"
+    points="
+      80,220
+      80,195
+      152,190
+      224,180
+      296,170
+      368,160
+      440,145
+      512,135
+      584,125
+      656,115
+      728,105
+      800,98
+      872,92
+      940,85
+      940,220
+    "
+  />
+
+  <!-- 라인 그래프 -->
+  <polyline
+    fill="none"
+    stroke="#58d5d9"
+    stroke-width="2"
+    points="
+      80,195
+      152,190
+      224,180
+      296,170
+      368,160
+      440,145
+      512,135
+      584,125
+      656,115
+      728,105
+      800,98
+      872,92
+      940,85
+    "
+  />
+
+  <!-- 각 월 포인트 -->
+  <g fill="#ffffff" stroke="#58d5d9" stroke-width="2">
+    <circle cx="80" cy="195" r="4" />
+    <circle cx="152" cy="190" r="4" />
+    <circle cx="224" cy="180" r="4" />
+    <circle cx="296" cy="170" r="4" />
+    <circle cx="368" cy="160" r="4" />
+    <circle cx="440" cy="145" r="4" />
+    <circle cx="512" cy="135" r="4" />
+    <circle cx="584" cy="125" r="4" />
+    <circle cx="656" cy="115" r="4" />
+    <circle cx="728" cy="105" r="4" />
+    <circle cx="800" cy="98" r="4" />
+    <circle cx="872" cy="92" r="4" />
+    <circle cx="940" cy="85" r="6" />
+  </g>
+</svg>
