@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200"><style>
+:root{--bg:#f4f1ea;--ink:#141414;--mute:#6b6760;--acc:#1a7f4b;--line:#d8d3c7}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0e0d;--ink:#f1ede4;--mute:#8f8a80;--acc:#4ade80;--line:#2a2926}}
+.serif{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif}
+.sans{font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif}
+.up{opacity:0;transform:translateY(18px);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.rule{transform-origin:left;transform:scaleX(0);animation:rule 1.2s .3s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes rule{to{transform:scaleX(1)}}
+.marq{animation:marq 22s linear infinite}@keyframes marq{to{transform:translateX(-600px)}}
+.blink{animation:bl 1.4s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.cyc{animation:cyc 12s cubic-bezier(.8,0,.2,1) infinite}
+@keyframes cyc{0%,22%{transform:translateY(0)}25%,47%{transform:translateY(-1em)}50%,72%{transform:translateY(-2em)}75%,97%{transform:translateY(-3em)}100%{transform:translateY(-4em)}}
+.draw{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 2.4s .4s ease forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.grow{transform-box:fill-box;transform-origin:top;transform:scaleY(0);animation:gr 1.6s .3s cubic-bezier(.7,0,.2,1) forwards}@keyframes gr{to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+</style><rect width="900" height="200" fill="var(--bg)"/><line x1="40" y1="24" x2="860" y2="24" stroke="var(--ink)" class="rule"/><text x="40" y="48" class="sans up" font-size="11" letter-spacing="4" fill="var(--acc)">05</text><text x="80" y="48" class="sans up" font-size="11" letter-spacing="4" fill="var(--mute)">NEXT ISSUE</text>
+<text x="40" y="112" class="serif up" font-size="38" fill="var(--ink)" style="animation-delay:0.15s">다음 호의 주인공은,</text>
+<text x="40" y="156" class="serif up" font-size="38" font-style="italic" fill="var(--acc)" style="animation-delay:0.30s">대표님의 프로젝트입니다.</text>
+<g class="sans up" style="animation-delay:0.50s" text-anchor="end"><text x="860" y="112" font-size="10.5" letter-spacing="3" fill="var(--mute)">CONTACT</text><text x="860" y="140" font-size="15" font-weight="700" fill="var(--ink)">dlnl.co.kr ↗</text><text x="860" y="162" font-size="13" fill="var(--mute)">dev@dlnl.co.kr</text></g>
+<circle cx="46" cy="186" r="4" fill="var(--acc)" class="blink"/><text x="58" y="190" class="sans" font-size="10" letter-spacing="2" fill="var(--mute)">OPEN FOR NEW PROJECTS</text></svg>

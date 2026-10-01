@@ -1,234 +1,36 @@
-<svg width="900" height="300" viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <!-- 그라데이션 배경 -->
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0d1117">
-        <animate attributeName="stop-color" values="#0d1117;#1a1b2e;#0d1117" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" style="stop-color:#161b22">
-        <animate attributeName="stop-color" values="#161b22;#2d1f3d;#161b22" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" style="stop-color:#0d1117">
-        <animate attributeName="stop-color" values="#0d1117;#1a2332;#0d1117" dur="8s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-
-    <!-- 텍스트 그라데이션 -->
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#2EC4B6">
-        <animate attributeName="stop-color" values="#2EC4B6;#a78bfa;#2EC4B6" dur="4s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" style="stop-color:#58d5d9">
-        <animate attributeName="stop-color" values="#58d5d9;#f472b6;#58d5d9" dur="4s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" style="stop-color:#a78bfa">
-        <animate attributeName="stop-color" values="#a78bfa;#2EC4B6;#a78bfa" dur="4s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-
-    <!-- 글로우 필터 -->
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <!-- 강한 글로우 -->
-    <filter id="strongGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
-
-  <style>
-    .title {
-      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 52px;
-      font-weight: 700;
-      fill: url(#textGrad);
-    }
-    .subtitle {
-      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 18px;
-      fill: #8b949e;
-    }
-    .tag {
-      font-family: 'Fira Code', monospace;
-      font-size: 13px;
-      fill: #58d5d9;
-    }
-    @keyframes float {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-8px); }
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 0.4; }
-      50% { opacity: 1; }
-    }
-    @keyframes dash {
-      to { stroke-dashoffset: -1000; }
-    }
-    @keyframes rotate {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-  </style>
-
-  <!-- 배경 -->
-  <rect width="900" height="300" fill="url(#bgGrad)"/>
-
-  <!-- 배경 그리드 패턴 -->
-  <g stroke="#21262d" stroke-width="0.5" opacity="0.5">
-    <line x1="0" y1="50" x2="900" y2="50"/>
-    <line x1="0" y1="100" x2="900" y2="100"/>
-    <line x1="0" y1="150" x2="900" y2="150"/>
-    <line x1="0" y1="200" x2="900" y2="200"/>
-    <line x1="0" y1="250" x2="900" y2="250"/>
-    <line x1="100" y1="0" x2="100" y2="300"/>
-    <line x1="200" y1="0" x2="200" y2="300"/>
-    <line x1="300" y1="0" x2="300" y2="300"/>
-    <line x1="400" y1="0" x2="400" y2="300"/>
-    <line x1="500" y1="0" x2="500" y2="300"/>
-    <line x1="600" y1="0" x2="600" y2="300"/>
-    <line x1="700" y1="0" x2="700" y2="300"/>
-    <line x1="800" y1="0" x2="800" y2="300"/>
-  </g>
-
-  <!-- 움직이는 라인들 -->
-  <g stroke="#2EC4B6" stroke-width="1" fill="none" opacity="0.3">
-    <path d="M0,280 Q200,250 400,260 T900,240" stroke-dasharray="10,20">
-      <animate attributeName="stroke-dashoffset" from="0" to="-300" dur="10s" repeatCount="indefinite"/>
-    </path>
-    <path d="M0,290 Q300,260 500,270 T900,250" stroke-dasharray="15,25">
-      <animate attributeName="stroke-dashoffset" from="0" to="-400" dur="12s" repeatCount="indefinite"/>
-    </path>
-  </g>
-
-  <!-- 떠다니는 기하학 도형들 -->
-  <g filter="url(#glow)">
-    <!-- 왼쪽 상단 원 -->
-    <circle cx="80" cy="60" r="25" fill="none" stroke="#2EC4B6" stroke-width="1.5" opacity="0.6">
-      <animate attributeName="r" values="25;28;25" dur="3s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.6;0.9;0.6" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="80" cy="60" r="15" fill="none" stroke="#a78bfa" stroke-width="1" opacity="0.4">
-      <animate attributeName="r" values="15;12;15" dur="3s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- 오른쪽 상단 육각형 -->
-    <g transform="translate(820, 70)">
-      <polygon points="0,-25 22,-12 22,12 0,25 -22,12 -22,-12" fill="none" stroke="#58d5d9" stroke-width="1.5" opacity="0.5">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
-      </polygon>
-    </g>
-
-    <!-- 왼쪽 하단 삼각형 -->
-    <g transform="translate(120, 230)">
-      <polygon points="0,-20 17,10 -17,10" fill="none" stroke="#f472b6" stroke-width="1.5" opacity="0.4">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="15s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.4;0.7;0.4" dur="4s" repeatCount="indefinite"/>
-      </polygon>
-    </g>
-
-    <!-- 오른쪽 하단 사각형 -->
-    <g transform="translate(780, 220)">
-      <rect x="-15" y="-15" width="30" height="30" fill="none" stroke="#2EC4B6" stroke-width="1" opacity="0.4">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
-      </rect>
-    </g>
-  </g>
-
-  <!-- 파티클/별들 -->
-  <g fill="#ffffff">
-    <circle cx="150" cy="100" r="1.5" opacity="0.6">
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="250" cy="80" r="1" opacity="0.4">
-      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="350" cy="50" r="1.5" opacity="0.5">
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="550" cy="70" r="1" opacity="0.6">
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="650" cy="90" r="1.5" opacity="0.4">
-      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="2.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="750" cy="55" r="1" opacity="0.5">
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="200" cy="220" r="1" opacity="0.4">
-      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="680" cy="240" r="1.5" opacity="0.5">
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.1s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- 메인 타이틀 -->
-  <g filter="url(#strongGlow)">
-    <text x="450" y="135" text-anchor="middle" class="title">
-      DLNL Son
-      <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/>
-    </text>
-  </g>
-
-  <!-- 서브타이틀 -->
-  <text x="450" y="175" text-anchor="middle" class="subtitle">
-    Full-Stack Developer  |  SI Company Operator  |  Automation Engineer
-    <animate attributeName="opacity" values="0;1" dur="1s" begin="0.5s" fill="freeze"/>
-  </text>
-
-  <!-- 기술 태그들 -->
-  <g class="tag" text-anchor="middle">
-    <text x="450" y="215" opacity="0">
-      React  ·  Next.js  ·  Node.js  ·  Python  ·  Flutter  ·  DevOps
-      <animate attributeName="opacity" values="0;0.8" dur="1s" begin="1s" fill="freeze"/>
-    </text>
-  </g>
-
-  <!-- 하단 라인 장식 -->
-  <g>
-    <line x1="200" y1="250" x2="700" y2="250" stroke="url(#textGrad)" stroke-width="2" opacity="0.6">
-      <animate attributeName="x1" values="450;200" dur="1s" begin="1.2s" fill="freeze"/>
-      <animate attributeName="x2" values="450;700" dur="1s" begin="1.2s" fill="freeze"/>
-      <animate attributeName="opacity" values="0;0.6" dur="1s" begin="1.2s" fill="freeze"/>
-    </line>
-    <!-- 라인 끝 점 -->
-    <circle cx="200" cy="250" r="3" fill="#2EC4B6" opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.5s" fill="freeze"/>
-      <animate attributeName="r" values="3;4;3" dur="2s" begin="2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="700" cy="250" r="3" fill="#a78bfa" opacity="0">
-      <animate attributeName="opacity" values="0;1" dur="0.5s" begin="1.5s" fill="freeze"/>
-      <animate attributeName="r" values="3;4;3" dur="2s" begin="2s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- 코너 장식 -->
-  <g stroke="#2EC4B6" stroke-width="2" fill="none" opacity="0.4">
-    <!-- 좌상단 -->
-    <path d="M0,40 L0,0 L40,0">
-      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite"/>
-    </path>
-    <!-- 우상단 -->
-    <path d="M860,0 L900,0 L900,40">
-      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite" begin="0.5s"/>
-    </path>
-    <!-- 좌하단 -->
-    <path d="M0,260 L0,300 L40,300">
-      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite" begin="1s"/>
-    </path>
-    <!-- 우하단 -->
-    <path d="M860,300 L900,300 L900,260">
-      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3s" repeatCount="indefinite" begin="1.5s"/>
-    </path>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440"><style>
+:root{--bg:#f4f1ea;--ink:#141414;--mute:#6b6760;--acc:#1a7f4b;--line:#d8d3c7}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0e0d;--ink:#f1ede4;--mute:#8f8a80;--acc:#4ade80;--line:#2a2926}}
+.serif{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif}
+.sans{font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif}
+.up{opacity:0;transform:translateY(18px);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.rule{transform-origin:left;transform:scaleX(0);animation:rule 1.2s .3s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes rule{to{transform:scaleX(1)}}
+.marq{animation:marq 22s linear infinite}@keyframes marq{to{transform:translateX(-600px)}}
+.blink{animation:bl 1.4s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.cyc{animation:cyc 12s cubic-bezier(.8,0,.2,1) infinite}
+@keyframes cyc{0%,22%{transform:translateY(0)}25%,47%{transform:translateY(-1em)}50%,72%{transform:translateY(-2em)}75%,97%{transform:translateY(-3em)}100%{transform:translateY(-4em)}}
+.draw{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 2.4s .4s ease forwards}@keyframes dr{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+</style>
+<rect width="900" height="440" fill="var(--bg)"/>
+<text x="450" y="150" text-anchor="middle" class="serif up" font-size="168" font-weight="700" letter-spacing="-6" fill="var(--ink)">DLNL</text>
+<text x="450" y="54" text-anchor="middle" class="sans up" font-size="11" letter-spacing="6" fill="var(--mute)">THE BUILDERS ISSUE · FALL 2026</text>
+<text x="40" y="224" class="serif up" font-size="58" font-style="italic" fill="var(--acc)" style="animation-delay:.25s">손이현</text>
+<text x="40" y="258" class="sans up" font-size="13" letter-spacing="3" fill="var(--ink)" style="animation-delay:.35s">SON YIHYEON — COO</text>
+<text x="40" y="300" class="serif up" font-size="22" fill="var(--ink)" style="animation-delay:.45s">“사업처럼 만들고,</text>
+<text x="40" y="328" class="serif up" font-size="22" fill="var(--ink)" style="animation-delay:.5s">  사업처럼 책임집니다.”</text>
+<g class="sans up" style="animation-delay:.65s" fill="var(--ink)">
+<text x="860" y="208" text-anchor="end" font-size="11" letter-spacing="2" fill="var(--acc)">INSIDE</text>
+<text x="860" y="236" text-anchor="end" font-size="16" font-weight="700">대기업·공공기관이 믿고 맡기는 팀의 차이</text>
+<text x="860" y="262" text-anchor="end" font-size="13" fill="var(--mute)">p.12 — 120+ 정부지원사업 납품기</text>
+<text x="860" y="284" text-anchor="end" font-size="13" fill="var(--mute)">p.24 — 대기업의 신뢰를 얻는 외주사</text>
+<text x="860" y="306" text-anchor="end" font-size="13" fill="var(--mute)">p.38 — 소스코드를 무상으로 주면 남는 게 없지 않아요?</text>
+<text x="860" y="328" text-anchor="end" font-size="13" fill="var(--mute)">p.42 — 하자보수 무제한 책임제를 시작한 계기</text></g>
+<g class="sans" font-size="15" font-weight="700" fill="var(--ink)">
+<text x="40" y="390">NOW BUILDING —</text>
+<svg x="186" y="372" width="420" height="24"><g class="cyc" font-size="15"><text y="18" fill="var(--acc)">AI 업무 자동화 에이전트</text><text y="33" fill="var(--acc)">SMB 재고·발주 ERP</text><text y="48" fill="var(--acc)">정부지원사업 MVP</text><text y="63" fill="var(--acc)">크롤링 데이터 파이프라인</text><text y="78" fill="var(--acc)">AI 업무 자동화 에이전트</text></g></svg></g>
+<line x1="40" y1="412" x2="860" y2="412" stroke="var(--ink)" class="rule"/>
+<text x="860" y="430" text-anchor="end" class="sans" font-size="10" letter-spacing="2" fill="var(--mute)">₩0 · SOURCE CODE INCLUDED</text>
 </svg>

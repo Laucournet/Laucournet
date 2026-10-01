@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280"><style>
+:root{--bg:#f4f1ea;--ink:#141414;--mute:#6b6760;--acc:#1a7f4b;--line:#d8d3c7}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0e0d;--ink:#f1ede4;--mute:#8f8a80;--acc:#4ade80;--line:#2a2926}}
+.serif{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif}
+.sans{font-family:-apple-system,"Helvetica Neue",Helvetica,Arial,sans-serif}
+.up{opacity:0;transform:translateY(18px);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.rule{transform-origin:left;transform:scaleX(0);animation:rule 1.2s .3s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes rule{to{transform:scaleX(1)}}
+.marq{animation:marq 22s linear infinite}@keyframes marq{to{transform:translateX(-600px)}}
+.blink{animation:bl 1.4s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.cyc{animation:cyc 12s cubic-bezier(.8,0,.2,1) infinite}
+@keyframes cyc{0%,22%{transform:translateY(0)}25%,47%{transform:translateY(-1em)}50%,72%{transform:translateY(-2em)}75%,97%{transform:translateY(-3em)}100%{transform:translateY(-4em)}}
+.draw{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 2.4s .4s ease forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.grow{transform-box:fill-box;transform-origin:top;transform:scaleY(0);animation:gr 1.6s .3s cubic-bezier(.7,0,.2,1) forwards}@keyframes gr{to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+</style><rect width="900" height="280" fill="var(--bg)"/><line x1="40" y1="24" x2="860" y2="24" stroke="var(--ink)" class="rule"/><text x="40" y="48" class="sans up" font-size="11" letter-spacing="4" fill="var(--acc)">01</text><text x="80" y="48" class="sans up" font-size="11" letter-spacing="4" fill="var(--mute)">ABOUT — 이 사람에 대하여</text>
+<text x="40" y="112" class="serif up" font-size="34" fill="var(--ink)" style="animation-delay:0.15s">풀스택 개발자로 시작해, PM을 거쳐,</text>
+<text x="40" y="154" class="serif up" font-size="34" font-style="italic" fill="var(--acc)" style="animation-delay:0.30s">지금은 사업을 굴립니다.</text>
+<g class="serif up" font-size="14.5" fill="var(--ink)" style="animation-delay:0.50s">
+<text x="40" y="200">(주)디엘엔엘 COO. 국회·지자체 등 공공기관과 주요 대기업 프로젝트를</text>
+<text x="40" y="222">수행해 온 개발사에서 첫 미팅부터 기획·개발·검수·운영까지 책임집니다.</text></g>
+<line x1="600" y1="80" x2="600" y2="250" stroke="var(--line)"/>
+<g class="up" style="animation-delay:0.70s"><text x="624" y="128" class="serif" font-size="64" fill="var(--acc)">“</text>
+<text x="624" y="150" class="serif" font-size="17" font-style="italic" fill="var(--ink)">개떡같이 말씀주셔도</text>
+<text x="624" y="176" class="serif" font-size="17" font-style="italic" fill="var(--ink)">찰떡같이 알아듣고,</text>
+<text x="624" y="202" class="serif" font-size="17" font-style="italic" fill="var(--ink)">완벽하게 만들어드립니다.</text>
+<text x="624" y="236" class="sans" font-size="10.5" letter-spacing="2" fill="var(--mute)">— DLNL WORKING PRINCIPLE</text></g></svg>
